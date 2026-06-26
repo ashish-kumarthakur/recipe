@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>Recipe Explorer</h1>
+        <p>Search dishes, read details, and curate your favorites.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="search-panel">
+        <form id="search-form">
+          <label for="search-input">Search recipes</label>
+          <div class="search-row">
+            <input
+              id="search-input"
+              type="text"
+              placeholder="Try \"pasta\" or \"chicken\""
+              required
+            />
+            <button type="submit">Search</button>
+          </div>
+        </form>
+        <div id="search-status" class="status"></div>
+      </section>
+
+      <section class="grid">
+        <div>
+          <h2>Results</h2>
+          <ul id="results" class="card-list"></ul>
+        </div>
+
+        <div>
+          <h2>Recipe Details</h2>
+          <article id="details" class="details-card">
+            <p>Pick a recipe to see instructions and ingredients.</p>
+          </article>
+        </div>
+
+        <div>
+          <h2>Favorites</h2>
+          <ul id="favorites" class="card-list"></ul>
+        </div>
+      </section>
+    </main>
+
+    <template id="recipe-card-template">
+      <li class="card">
+        <img alt="" class="thumb" />
+        <div class="card-body">
+          <h3 class="title"></h3>
+          <p class="meta"></p>
+        </div>
+        <div class="card-actions"></div>
+      </li>
+    </template>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
+
